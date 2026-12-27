@@ -1,0 +1,61 @@
+# PlanScanner
+
+> Android app that draws floor plans of rooms and homes with augmented reality (ARCore): aim at the corners, get a floor plan with measurements, edit it, furnish it, view it in 3D and export it. Package: com.planscanner.app. Independent app by Michele Esposito. Free to use with limits; optional purchases (Home, one-time; Pro, subscription). No ads, no account.
+
+Google Play: https://play.google.com/store/apps/details?id=com.planscanner.app
+Website (English): https://planscanner.app/
+Also available in Italian, Spanish, German, French and Brazilian Portuguese (see llms.txt for links).
+
+## From corners to floor plan
+
+1. Aim at the corners. Point the camera at the floor, walk along the walls, aim at each corner and confirm it with a button (corners are aimed at, not tapped). If furniture hides a corner, the app works it out from the walls next to it.
+2. Tidy up the plan. Drag the corners or type in the exact measurement. Add doors, windows, furniture and more rooms.
+3. See it in 3D and share it. Check everything in 3D, then create a PDF to scale, an image or a CAD file.
+
+Without the camera, a room can be created by typing its measurements (rectangle or L-shape only), or by tracing an existing floor plan that you photograph or import.
+
+## Other tools
+
+- Ruler: two points give a distance, three give the size of a piece of furniture.
+- Will it fit: enter the size of a sofa, fridge, wardrobe, bed or table and pick the room; the app checks the door openings and says which one is too narrow, and by how much. It does not consider stairs, turns or other obstacles along the way.
+- Materials: an estimate of paint, flooring and skirting, with a shopping list.
+- Quotes: choose items and prices for the surveyed rooms; before you leave the site, the app tells you what to double-check.
+
+## Export formats
+
+PDF to scale (1:50 or 1:100), DXF R12 for CAD programs (AutoCAD, LibreCAD, QCAD and others; walls, doors, windows and dimensions on separate layers), PNG, SVG, OBJ for 3D software, CSV for spreadsheets.
+
+## Plans
+
+- Free: room surveys, editor, 3D, ruler, materials, door check and all export formats, with the PlanScanner signature on the files. Limits: 1 survey from an existing floor plan, 3 pieces of furniture per survey, 1 tape-checked wall per room, and 2 trial PDFs in total across quotes and wall elevations. No ads, no time limit.
+- Home (one-time purchase): no signature on the files; unlimited furniture, surveys from existing floor plans and tape-checked walls.
+- Pro (subscription, monthly or yearly; the yearly plan starts with a 7-day free trial): everything in Home, your details and logo on PDFs, quotes and wall elevations as PDFs.
+
+The price for your country is shown in the app before you pay.
+
+## Privacy
+
+- No account, no email, no password.
+- The app has no permission to use the internet and the developer runs no server for it.
+- Surveys are stored on the phone and, if you have it turned on, in your Google account backup.
+- Camera images are neither saved nor sent while scanning.
+- Scanning uses Google Play Services for AR (ARCore), which sends Google some technical data of its own.
+- Privacy policy: https://planscanner.app/privacy-en.html (English), https://planscanner.app/privacy.html (Italian).
+
+## Requirements
+
+Android 7.0 or later. AR scanning needs a phone that supports ARCore. On other phones you can still create rooms by typing measurements or tracing an existing floor plan, and use the editor, 3D view and exports. There is no iPhone version.
+
+## Frequently asked questions
+
+Q: How accurate is it?
+A: It depends on the phone, the light and how you aim. It is good for furnishing, quoting and getting a clear idea, but always check important measurements with a tape measure. You can type the exact figure into the editor. No accuracy figure is claimed.
+
+Q: Do I need an internet connection?
+A: Not to measure, edit or export. Google Play needs it to download the app and for purchases.
+
+Q: Can I use it as an official floor plan?
+A: No. The measurements are a guide only. For official or cadastral documents you need a qualified professional.
+
+Q: What if I change phones?
+A: Export a backup from the settings and import it on the new phone. Purchases come back with the same Google account.

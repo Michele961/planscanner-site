@@ -1,0 +1,22 @@
+# PlanScanner
+
+> PlanScanner is an Android app (package com.planscanner.app) that draws the floor plan of a room or home with augmented reality: you walk along the walls, aim at each floor corner and confirm it with a button. You can edit the plan, furnish it, view it in 3D and export it. Free to use with limits, no ads, no account. Android only.
+
+Download: [PlanScanner on Google Play](https://play.google.com/store/apps/details?id=com.planscanner.app)
+
+## Landing pages (same content, one per language)
+
+- [English](https://planscanner.app/)
+- [Italiano](https://planscanner.app/it/)
+- [Español](https://planscanner.app/es/)
+- [Deutsch](https://planscanner.app/de/)
+- [Français](https://planscanner.app/fr/)
+- [Português (Brasil)](https://planscanner.app/pt-br/)
+
+## Documents
+
+- [Full description (features, plans, formats, privacy, FAQ)](https://planscanner.app/llms-full.txt)
+- [Privacy policy, English](https://planscanner.app/privacy-en.html)
+- [Informativa sulla privacy, italiano](https://planscanner.app/privacy.html)
+- [Terms of use, English](https://planscanner.app/terms-en.html)
+- [Condizioni d'uso, italiano](https://planscanner.app/terms.html)

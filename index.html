@@ -1,24 +1,201 @@
-<!doctype html>
-<html lang="it">
+<!DOCTYPE html>
+<!--
+  GENERATO da tools/genera_sito.py (testi in tools/sito_testi/): modifica quelli,
+  non l'HTML. La copia pubblicata la prepara tools/prepara_sito.py.
+  Vedi docs/README-sito.md.
+-->
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>PlanScanner</title>
-<link rel="icon" href="/assets/icon-512.png">
-<style>
-:root{--c:#1b2430;--m:#5b6675;--b:#fff;--a:#0b5ed7}
-@media(prefers-color-scheme:dark){:root{--c:#e8edf2;--m:#a2adba;--b:#12171d;--a:#7db4ff}}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--b);color:var(--c);font:18px/1.5 system-ui,sans-serif;text-align:center}
-main{padding:32px 20px}img{width:112px;height:112px;border-radius:24px}h1{margin:16px 0 4px;font-size:30px}p{margin:6px 0;color:var(--m)}a{color:var(--a)}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="1jvl4Rlujqh9gZnwONGLF9byIGTKpYdspw9YKJedMXg">
+<title>Floor plan app for Android: scan a room with your phone</title>
+<meta name="description" content="Aim at the corners and get a floor plan with measurements. Edit it, view it in 3D, export it as a PDF. Free to use, with no ads and no account.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1068f5">
+<link rel="canonical" href="https://planscanner.app/">
+<link rel="alternate" hreflang="en" href="https://planscanner.app/">
+<link rel="alternate" hreflang="it" href="https://planscanner.app/it/">
+<link rel="alternate" hreflang="es" href="https://planscanner.app/es/">
+<link rel="alternate" hreflang="de" href="https://planscanner.app/de/">
+<link rel="alternate" hreflang="fr" href="https://planscanner.app/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://planscanner.app/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://planscanner.app/">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+<link rel="preload" href="assets/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/sito.css">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlanScanner">
+<meta property="og:title" content="Floor plan app for Android: scan a room with your phone">
+<meta property="og:description" content="Aim at the corners and get a floor plan with measurements. Edit it, view it in 3D, export it as a PDF. Free to use, with no ads and no account.">
+<meta property="og:url" content="https://planscanner.app/">
+<meta property="og:image" content="https://planscanner.app/assets/og/en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Your floor plan, made with your phone">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Floor plan app for Android: scan a room with your phone">
+<meta name="twitter:description" content="Aim at the corners and get a floor plan with measurements. Edit it, view it in 3D, export it as a PDF. Free to use, with no ads and no account.">
+<meta name="twitter:image" content="https://planscanner.app/assets/og/en.jpg">
+<meta name="twitter:image:alt" content="Your floor plan, made with your phone">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://planscanner.app/#app",
+  "name": "PlanScanner",
+  "url": "https://planscanner.app/",
+  "description": "Aim at the corners and get a floor plan with measurements. Edit it, view it in 3D, export it as a PDF. Free to use, with no ads and no account.",
+  "operatingSystem": "Android 7.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "en",
+  "image": "https://planscanner.app/assets/icon-512.png",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.planscanner.app",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.planscanner.app",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Michele Esposito"
+  }
+}
+</script>
 </head>
 <body>
+<svg width="0" height="0" class="simboli" aria-hidden="true"><defs>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="giu" viewBox="0 0 16 16"><path d="M3 5.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="sc" viewBox="0 0 20 20"><path d="M10 3v10m0 0l-4.5-4.5M10 13l4.5-4.5M3.500 17h13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<div class="suggerisci" data-l="it" hidden><a href="it/" hreflang="it" lang="it">Questa pagina c&#x27;è anche in italiano</a><button type="button" aria-label="Close">&#215;</button></div>
+<div class="suggerisci" data-l="es" hidden><a href="es/" hreflang="es" lang="es">Esta página también está en español</a><button type="button" aria-label="Close">&#215;</button></div>
+<div class="suggerisci" data-l="de" hidden><a href="de/" hreflang="de" lang="de">Diese Seite gibt es auch auf Deutsch</a><button type="button" aria-label="Close">&#215;</button></div>
+<div class="suggerisci" data-l="fr" hidden><a href="fr/" hreflang="fr" lang="fr">Cette page existe aussi en français</a><button type="button" aria-label="Close">&#215;</button></div>
+<div class="suggerisci" data-l="pt" hidden><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Esta página também está disponível em português</a><button type="button" aria-label="Close">&#215;</button></div>
+<script>
+(function(){var l=(navigator.language||"").slice(0,2).toLowerCase();
+document.querySelectorAll(".suggerisci").forEach(function(r){if(r.getAttribute("data-l")!==l)return;
+r.hidden=false;r.querySelector("button").onclick=function(){r.hidden=true};});})();
+</script>
+<header class="top"><div class="w">
+ <a class="logo" href="#"><img src="assets/icon-96.png" width="96" height="96" alt="">PlanScanner</a>
+ <nav aria-label="Sections"><a href="#how">How it works</a><a href="#work">For work</a><a href="#prices">Pricing</a><a href="#faq">FAQ</a></nav>
+ <details class="lang"><summary><span class="vh">Language: </span>English <svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><div><a href="it/" hreflang="it" lang="it">Italiano</a><a href="es/" hreflang="es" lang="es">Español</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></div></details>
+</div></header>
+
 <main>
-<img src="/assets/icon-512.png" alt="">
-<h1>PlanScanner</h1>
-<p>Il sito arriva a breve. <span lang="en">Our website is coming soon.</span></p>
-<p><a href="https://play.google.com/store/apps/details?id=com.planscanner.app">PlanScanner su Google Play</a></p>
+<section class="hero"><div class="w">
+ <div class="txt">
+  <h1>Your floor plan, made with your phone</h1>
+  <p class="lead">Walk along the walls and aim at the corners: we guide you step by step. You end up with a floor plan with all the measurements, ready to edit, furnish and view in 3D.</p>
+  <a class="b" href="https://play.google.com/store/apps/details?id=com.planscanner.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#sc"/></svg>Get it on Google Play</a>
+  <p class="meno">Free, with no ads and no account. For Android.</p>
+ </div>
+ <div class="duo">
+  <div class="tel c"><img src="assets/shots/en/pianta.webp" width="676" height="1396" alt="The floor plan of a five-room apartment, with the measurements of every wall" fetchpriority="high" decoding="async"></div>
+  <div class="tel a"><img src="assets/shots/scansione.webp" width="676" height="1508" alt="Scanning a living room: corners marked on the floor and the floor plan taking shape" decoding="async"></div>
+ </div>
+</div></section>
+
+<section id="how"><div class="w">
+ <h2>From corners to floor plan in three steps</h2>
+ <ol class="passi">
+<li>
+<svg viewBox="0 0 360 240" role="img" aria-label="A room with its floor corners marked"><path d="M70 60L250 40 310 150 90 200z" fill="#cfe2ff"/><path d="M70 60V14M250 40V8" stroke="#9dbcf0" stroke-width="3"/><path class="tratto" pathLength="1" d="M90 200L70 60 250 40 310 150z" fill="none" stroke="#0b63f3" stroke-width="6" stroke-linejoin="round"/><g fill="#ffc533" stroke="#0a1c3d" stroke-width="3.5"><circle cx="90" cy="200" r="10"/><circle cx="70" cy="60" r="10"/><circle cx="250" cy="40" r="10"/><circle cx="310" cy="150" r="10"/></g></svg>
+<h3>Aim at the corners</h3><p>Point your camera at the floor, walk around and aim at each corner. If furniture is hiding one, we work it out from the walls next to it.</p></li>
+<li>
+<svg viewBox="0 0 360 240" role="img" aria-label="The floor plan of two rooms with measurements"><g fill="#fff" stroke="#0a1c3d" stroke-width="8" stroke-linejoin="miter"><path d="M70 50H290V200H70z"/><path d="M180 50V120M180 160V200"/></g><path d="M180 120a40 40 0 0 1 40 40" fill="none" stroke="#0b63f3" stroke-width="3"/><path d="M180 160h40" stroke="#0b63f3" stroke-width="4"/><path d="M95 50h50M220 50h45" stroke="#7db2ff" stroke-width="8"/><g font-family="Jakarta,sans-serif" font-weight="700" font-size="15" fill="#0a1c3d" text-anchor="middle"><text x="125" y="32">11′10″</text><text x="236" y="32">11′10″</text><text x="42" y="130" transform="rotate(-90 42 130)">13′1″</text></g></svg>
+<h3>Tidy up the plan</h3><p>Drag the corners or type in the exact measurement. Add doors, windows, furniture and more rooms.</p></li>
+<li>
+<svg viewBox="0 0 360 240" role="img" aria-label="A PDF sheet and a room in three dimensions"><path d="M60 40h120l30 30v140H60z" fill="#fff" stroke="#0a1c3d" stroke-width="5" stroke-linejoin="round"/><path d="M180 40v30h30" fill="none" stroke="#0a1c3d" stroke-width="5" stroke-linejoin="round"/><path d="M84 96h74v50H84zM120 96v50" fill="none" stroke="#0b63f3" stroke-width="5"/><path d="M84 168h96M84 186h62" stroke="#b9cff3" stroke-width="7" stroke-linecap="round"/><path d="M222 158l56-32 62 34-56 34z" fill="#fff"/><path d="M222 158v-34l56-32v34z" fill="#7db2ff"/><path d="M278 92l62 34v34l-62-34z" fill="#0b63f3"/><path d="M262 160l22-12 26 14-22 13z" fill="#ffc533"/><path d="M262 160v-10l22-12 26 14v10l-22 13z" fill="#ffc533"/><path d="M262 150l26 14v11l-26-15z" fill="#e0a200"/></svg>
+<h3>See it in 3D and share it</h3><p>Check everything in 3D, then create a PDF to scale, an image or a CAD file.</p></li>
+ </ol>
+</div></section>
+
+<section class="passa"><div class="w">
+ <div class="txt">
+  <h2>Will the sofa fit?</h2>
+  <p class="lead">Enter its size and pick the room. We check the doors and tell you which one is too narrow, and by how much.</p>
+  <ul class="ver">
+<li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Find out before you buy, not on delivery day</li>
+<li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Put it on the plan and see how far it is from the walls</li>
+<li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Works for fridges, wardrobes, beds and tables too</li>
+  </ul>
+  <p class="occhio">We only check the door openings. Stairs, tight turns and anything else in the way are for you to judge.</p>
+ </div>
+ <div class="tel"><img src="assets/shots/en/cipassa.webp" width="676" height="1396" alt="The door check: the sofa is five centimeters too big to get through the living room door" loading="lazy" decoding="async"></div>
+</div></section>
+
+<section><div class="w">
+ <h2>Everything you need before the work starts</h2>
+ <div class="quattro">
+<figure><figcaption><h3>Already have a floor plan?</h3><p>Photograph or import it, trace over it, and you have a plan with measurements.</p></figcaption><div class="s"><img src="assets/shots/en/piantina.webp" width="676" height="1396" alt="An existing floor plan traced room by room" loading="lazy" decoding="async"></div></figure>
+<figure><figcaption><h3>A tape in your pocket</h3><p>Two points give you a distance. Three give you the size of a piece of furniture.</p></figcaption><div class="s"><img src="assets/shots/righello.webp" width="676" height="1508" alt="The ruler measuring the width and height of a sideboard" loading="lazy" class="righello" decoding="async"></div></figure>
+<figure><figcaption><h3>How much paint?</h3><p>An estimate for paint, flooring and skirting, with a shopping list.</p></figcaption><div class="s"><img src="assets/shots/en/materiali.webp" width="676" height="1396" alt="The materials estimate for a room" loading="lazy" decoding="async"></div></figure>
+<figure><figcaption><h3>Your home in 3D</h3><p>Look at it from every side, with your furniture already in place.</p></figcaption><div class="s"><img src="assets/shots/en/tredi.webp" width="676" height="1396" alt="Two furnished rooms seen in 3D" loading="lazy" class="tredi" decoding="async"></div></figure>
+ </div>
+</div></section>
+
+<section class="lavoro" id="work"><div class="w">
+ <div class="foto"><img src="assets/shots/en/preventivo.webp" width="1000" height="1260" alt="A PDF quote with a logo, line items and a total" loading="lazy" decoding="async"></div>
+ <div>
+  <h2>From site visit to quote</h2>
+  <p class="lead">Survey the rooms, choose your items and prices, and with Pro hand over a PDF with your name and logo. The first two PDFs are free, so you can try it. Before you leave, we tell you what to double-check.</p>
+  <h3>The files you need</h3>
+  <ul class="for"><li>PDF<span>at 1:50 or 1:100 scale</span></li><li>DXF<span>for CAD</span></li><li>SVG</li><li>OBJ<span>for 3D</span></li><li>PNG</li><li>CSV<span>for Excel</span></li></ul>
+ </div>
+</div></section>
+
+<section id="prices"><div class="w">
+ <h2>Start free, pay only if you need more</h2>
+ <div class="piani">
+  <article><h3>Free</h3><p class="euro parole">No cost</p><small>No ads, no time limit</small><ul><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Room surveys, editor, 3D and exports</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Ruler, materials and door check</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>One survey from an existing floor plan and 3 pieces of furniture per survey</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Files carry the PlanScanner signature</li></ul></article>
+  <article class="su"><h3>Home</h3><p class="euro parole">Pay once</p><small>One payment, for your own home</small><ul><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Files without the PlanScanner signature</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Unlimited furniture on the plan</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Unlimited surveys from existing floor plans</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Unlimited tape-checked walls</li></ul></article>
+  <article><h3>Pro</h3><p class="euro parole">Subscription</p><small>Monthly or yearly. The yearly plan starts with a 7-day free trial</small><ul><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Everything in Home</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Your details and logo on PDFs</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Quotes as PDFs for your client</li><li><svg aria-hidden="true" focusable="false"><use href="#ok"/></svg>Wall elevations as PDFs</li></ul></article>
+ </div>
+ <p class="nota">You’ll see the price for your country in the app before you pay. Pro renews automatically, and you can cancel anytime in Google Play.</p>
+</div></section>
+
+<section class="priv"><div class="w">
+ <h2>Your surveys stay yours</h2>
+ <dl>
+<div><dt>No account</dt><dd>Open the app and get started. We don’t ask for your email or a password.</dd></div>
+<div><dt>No server of ours</dt><dd>The app has no permission to use the internet. Your surveys stay on your phone and, if you have it turned on, in your Google account backup.</dd></div>
+<div><dt>No photos of your home</dt><dd>Camera images are neither saved nor sent while you scan.</dd></div>
+ </dl>
+ <p class="nota">Scanning uses Google’s ARCore, which collects some technical data of its own. You’ll find the details in our <a href="privacy-en.html">privacy policy</a>.</p>
+</div></section>
+
+<section class="faq" id="faq"><div class="w">
+ <h2>Frequently asked questions</h2>
+ <div>
+<details open><summary>How accurate is it?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>It depends on your phone, the light and how you aim. It’s good for furnishing, quoting and getting a clear idea, but always check important measurements with a tape measure. You can type the exact figure into the editor.</p></details>
+<details><summary>Will it work on my phone?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>You need Android 7.0 or later. To scan, your phone has to support ARCore. If it doesn’t, you can create rooms by typing in the measurements or start from an existing floor plan, and still use the editor, 3D and exports.</p></details>
+<details><summary>Is there an iPhone version?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>Not for now. It’s Android only.</p></details>
+<details><summary>Do I need an internet connection?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>Not to measure, edit or export. Google Play needs it to download the app and for purchases.</p></details>
+<details><summary>Can I open the plan in AutoCAD?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>Yes, just export it as DXF. It opens in AutoCAD, LibreCAD, QCAD and other CAD programs, with walls, doors, windows and dimensions on separate layers.</p></details>
+<details><summary>Can I use it as an official floor plan?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>No. The measurements are a guide only. For official documents you need a qualified professional.</p></details>
+<details><summary>What if I change phones?<svg aria-hidden="true" focusable="false"><use href="#giu"/></svg></summary><p>Export a backup from the settings and import it on your new phone. Your purchases come back with the same Google account.</p></details>
+ </div>
+</div></section>
+
+<section class="fine"><div class="w">
+ <h2>Start with the room you’re in</h2>
+ <p class="lead">Download the app, point your camera at the floor and follow the instructions.</p>
+ <a class="b" href="https://play.google.com/store/apps/details?id=com.planscanner.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#sc"/></svg>Get it on Google Play</a>
+</div></section>
 </main>
+<footer><div class="w"><a href="privacy-en.html">Privacy policy</a><a href="terms-en.html">Terms of use</a><a href="mailto:info@planscanner.app">info@planscanner.app</a><p>PlanScanner is an independent app by Michele Esposito. Android, Google Play and ARCore are trademarks of Google LLC.</p></div></footer>
 </body>
 </html>
